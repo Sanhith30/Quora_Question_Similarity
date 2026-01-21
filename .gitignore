@@ -46,13 +46,18 @@ env/
 logs/
 app.log
 
-# Model files (if large)
-# model.pkl
-# cv.pkl
+# Model files (too large for GitHub)
+model.pkl
+cv.pkl
 
-# Data files
+# Data files (too large for GitHub)
 *.csv
 !requirements.txt
+final_features.csv
+final_features_with_mean_tfidf_w2c.csv
+preprocessed_data.csv
+preprocessed_data(Basic).csv
+train.csv
 
 # Testing
 .pytest_cache/
